@@ -1,0 +1,135 @@
+:root {
+    --background: #F7F8FB;
+    --name-color: #023DFF;
+    --job-color: #5C6A95;
+    --hover-color: #F94159;
+}
+
+@font-face {
+    font-family: "VelaSans";
+    src: url("fonts/VelaSans-GX.ttf") format("truetype");
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    font-family: "VelaSans", sans-serif;
+    letter-spacing: -1%;
+}
+
+.container {
+    width: 100%;
+    max-width: 482px;
+    margin: 0 auto;
+}
+
+.hero {
+    margin-top: 300px;
+    text-align: left;
+    padding: 0 16px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--name-color);
+}
+
+p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--job-color);
+}
+
+.links {
+    margin-top: 60px;
+    margin-bottom: 100px;
+}
+
+.links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 44px;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--job-color);
+    text-decoration: none;
+    transition: color 120ms ease-out;
+}
+
+.links svg {
+    color: var(--name-color);
+    transition: color 120ms ease-out;
+}
+
+.links a:hover {
+    color: var(--hover-color);
+}
+
+.links a:hover svg {
+    color: var(--hover-color);
+}
+
+.links img {
+    width: 24px;
+    height: 24px;
+}
+
+.profile {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    justify-content: space-between;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 450px);
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+    padding: 0 16px;
+}
+
+.card {
+    width: 450px;
+    height: 369px;
+    background: #D7DDE6;
+    border: 1px solid rgba(0, 58, 184, 0.1);
+    border-radius: 32px;
+    corner-shape: squircle;
+}
+
+@media (max-width: 1448px) {
+    .projects {
+        grid-template-columns: 450px;
+    }
+}
+
+@media (max-width: 483px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 100%;
+        aspect-ratio: 450 / 369;
+        height: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero {
+        margin-top: 100px;
+    }
+}
