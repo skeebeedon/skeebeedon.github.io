@@ -181,7 +181,7 @@ p {
 body {letter-spacing:-0.01em;}
 .card {box-sizing:border-box;overflow:hidden;}
 .card img {display:block;width:100%;height:100%;object-fit:cover;}
-.project-link {display:block;min-width:0;color:#1D1D1F;text-decoration:none;}
+.project-link, .project-card {display:block;min-width:0;color:#1D1D1F;text-decoration:none;}
 .project-name {
     display: block;
     margin-top: 12px;
@@ -777,3 +777,5 @@ body {letter-spacing:-0.01em;}
         }
     }
 }
+
+.project-card--soon .card img { opacity: .5; }
