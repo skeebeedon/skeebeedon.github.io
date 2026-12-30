@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проектирование личного кабинета и&nbsp;сценария коллективных покупок — портфолио</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="carousel.js?v=5" defer></script>
+    <script src="case-reveal.js" defer></script>
+</head>
+<body>
+    <main class="case">
+        <nav class="case-navigation" aria-label="Навигация по портфолио">
+            <a class="back" href="index.html">
+                <svg viewBox="0 0 12 12" aria-hidden="true">
+                    <path d="M8 1 3 6l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Все проекты
+            </a>
+        </nav>
+
+        <header class="case-header case-copy">
+            <h1>Проектирование личного кабинета и&nbsp;сценария коллективных покупок</h1>
+        </header>
+
+        <section class="case-section" aria-labelledby="task">
+            <div class="case-copy">
+                <h2 id="task">Задача</h2>
+                <ul>
+                    <li>CheapMart&nbsp;— интернет-магазин корейской косметики и&nbsp;товаров для&nbsp;дома с&nbsp;возможностью индивидуальных и&nbsp;коллективных покупок.</li>
+                    <li>Необходимо было переработать существующий сценарий коллективного заказа: от&nbsp;приглашения участников до&nbsp;оформления покупки.</li>
+                    <li>Особое внимание уделить распределению прав между участниками, управлению общей корзиной и&nbsp;обработке нестандартных ситуаций.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="solution">
+            <div class="case-group">
+                <div class="case-copy">
+                    <h2 id="solution">Как решал задачу</h2>
+                    <ul>
+                        <li>Спроектировал сценарий приглашения: организатор может скопировать ссылку или&nbsp;отправить её&nbsp;другим покупателям через&nbsp;мессенджеры и&nbsp;электронную почту.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <div class="case-slider case-slider--device-pair" data-carousel role="region" aria-roledescription="карусель" aria-label="Приглашение участников: отправитель" tabindex="0">
+                        <div class="case-slider__viewport">
+                            <div class="case-slider__track">
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/cheapmart/invite-sender-desktop.webp" alt="Пригласительная ссылка организатора: десктоп" width="960" height="600" loading="lazy" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide case-slider__slide--portrait" data-carousel-slide>
+                                    <img src="images/cheapmart/invite-sender-mobile.webp" alt="Пригласительная ссылка организатора: мобильная версия" width="360" height="600" loading="lazy" draggable="false">
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="case-slider__controls" role="group" aria-label="Навигация по слайдам">
+                            <div class="case-slider__dots" data-carousel-dots aria-hidden="true"></div>
+                            <div class="case-slider__arrows">
+                                <button class="case-slider__arrow" data-carousel-prev type="button" aria-label="Предыдущий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M13.5 8H2.5M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="case-slider__arrow" data-carousel-next type="button" aria-label="Следующий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <span class="case-slider__status" data-carousel-status role="status" aria-live="polite" aria-atomic="true"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>Для&nbsp;получателя ссылки предусмотрел экран с&nbsp;предложением присоединиться к&nbsp;коллективному заказу и&nbsp;сразу перейти к&nbsp;выбору товаров.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <div class="case-slider case-slider--device-pair" data-carousel role="region" aria-roledescription="карусель" aria-label="Приглашение участников: получатель" tabindex="0">
+                        <div class="case-slider__viewport">
+                            <div class="case-slider__track">
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/cheapmart/invite-recipient-desktop.webp" alt="Приглашение присоединиться к коллективному заказу: десктоп" width="960" height="600" loading="lazy" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide case-slider__slide--portrait" data-carousel-slide>
+                                    <img src="images/cheapmart/invite-recipient-mobile.webp" alt="Приглашение присоединиться к коллективному заказу: мобильная версия" width="360" height="600" loading="lazy" draggable="false">
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="case-slider__controls" role="group" aria-label="Навигация по слайдам">
+                            <div class="case-slider__dots" data-carousel-dots aria-hidden="true"></div>
+                            <div class="case-slider__arrows">
+                                <button class="case-slider__arrow" data-carousel-prev type="button" aria-label="Предыдущий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M13.5 8H2.5M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="case-slider__arrow" data-carousel-next type="button" aria-label="Следующий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <span class="case-slider__status" data-carousel-status role="status" aria-live="polite" aria-atomic="true"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>Разграничил возможности организатора и&nbsp;участников. Организатор видит все товары с&nbsp;разбивкой по&nbsp;покупателям, общую сумму заказа и&nbsp;может перейти к&nbsp;оформлению при&nbsp;выполнении условий покупки.</li>
+                        <li>Участник видит только свои товары и&nbsp;их&nbsp;стоимость, управляет содержимым своей корзины, но не&nbsp;может самостоятельно оформить коллективный заказ.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <div class="case-slider" data-carousel role="region" aria-roledescription="карусель" aria-label="Сравнение корзин организатора и участника" tabindex="0">
+                        <div class="case-slider__viewport">
+                            <div class="case-slider__track">
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/cheapmart/cart-organizer.png" alt="Корзина организатора с товарами всех участников и общей суммой" width="1920" height="1066" loading="lazy" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/cheapmart/cart-participant.png" alt="Корзина участника со своими товарами и собственной суммой" width="1920" height="1066" loading="lazy" draggable="false">
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="case-slider__controls" role="group" aria-label="Навигация по слайдам">
+                            <div class="case-slider__dots" data-carousel-dots aria-hidden="true"></div>
+                            <div class="case-slider__arrows">
+                                <button class="case-slider__arrow" data-carousel-prev type="button" aria-label="Предыдущий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M13.5 8H2.5M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="case-slider__arrow" data-carousel-next type="button" aria-label="Следующий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <span class="case-slider__status" data-carousel-status role="status" aria-live="polite" aria-atomic="true"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>Вынес недоступные для&nbsp;заказа товары в&nbsp;отдельный блок с&nbsp;вкладками по&nbsp;покупателям. Организатор видит, у&nbsp;кого изменился состав заказа, и&nbsp;какие позиции не&nbsp;будут включены в&nbsp;общую покупку.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/cheapmart/cart-unavailable.webp" alt="Недоступные товары участников в корзине организатора" width="1920" height="467" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>После перехода организатора к&nbsp;оформлению заказа добавление, удаление и&nbsp;изменение количества товаров участниками временно недоступны. Это позволяет сохранить состав заказа на&nbsp;время оформления.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/cheapmart/cart-locked.png" alt="Корзина участника, пока организатор оформляет заказ" width="1920" height="704" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>Ограничение действует не&nbsp;только в&nbsp;корзине, но и&nbsp;в&nbsp;каталоге и&nbsp;на&nbsp;странице товара. Для&nbsp;недоступных действий предусмотрел неактивные кнопки и&nbsp;уведомление с&nbsp;объяснением причины.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/cheapmart/catalog-locked.webp" alt="Недоступная кнопка добавления товара в каталоге" width="1920" height="787" loading="lazy">
+                    </figure>
+                    <figure>
+                        <img src="images/cheapmart/product-locked.webp" alt="Недоступная кнопка добавления на странице товара и уведомление о причине" width="1920" height="787" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>Предусмотрел подтверждение отмены коллективной покупки со&nbsp;стороны организатора и&nbsp;уведомление для&nbsp;участников. Товары из&nbsp;корзин зарегистрированных участников автоматически сохраняются в&nbsp;избранном, чтобы после отмены им не&nbsp;пришлось искать их&nbsp;заново.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/cheapmart/cancel-organizer.webp" alt="Подтверждение отмены коллективного заказа организатором" width="1920" height="800" loading="lazy">
+                    </figure>
+                    <figure>
+                        <img src="images/cheapmart/cancel-participant.webp" alt="Сообщение об отмене заказа и сохранении товаров в избранном у зарегистрированного участника" width="1920" height="800" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="result">
+            <div class="case-copy">
+                <h2 id="result">Результат</h2>
+                <ul>
+                    <li>Магазин получает проработанный сценарий коллективных покупок с&nbsp;возможностью объединять заказы нескольких клиентов.</li>
+                    <li>Организатор может управлять общей покупкой без&nbsp;необходимости самостоятельно собирать списки товаров участников.</li>
+                    <li>Разграничение прав и&nbsp;блокировка изменений помогают избежать конфликтующих действий при&nbsp;оформлении заказа, а&nbsp;сохранение товаров в&nbsp;избранном позволяет участникам вернуться к&nbsp;выбранным товарам после отмены покупки.</li>
+                </ul>
+            </div>
+        </section>
+
+        <nav class="case-navigation case-navigation--bottom" aria-label="Вернуться ко всем проектам">
+            <a class="back" href="index.html">
+                <svg viewBox="0 0 12 12" aria-hidden="true">
+                    <path d="M8 1 3 6l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Все проекты
+            </a>
+        </nav>
+    </main>
+</body>
+</html>

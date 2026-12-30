@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Готовое решение для ветеринарных клиник — портфолио</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="carousel.js?v=4" defer></script>
+    <script src="case-reveal.js" defer></script>
+</head>
+<body>
+    <main class="case">
+        <nav class="case-navigation" aria-label="Навигация по портфолио">
+            <a class="back" href="index.html">
+                <svg viewBox="0 0 12 12" aria-hidden="true">
+                    <path d="M8 1 3 6l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Все проекты
+            </a>
+        </nav>
+
+        <header class="case-header case-copy">
+            <h1>Готовое решение для ветеринарных клиник</h1>
+        </header>
+
+        <section class="case-section" aria-labelledby="task">
+            <div class="case-copy">
+                <h2 id="task">Задача</h2>
+                <ul>
+                    <li>Внутренний продукт компании для&nbsp;ветеринарных клиник, у&nbsp;которых нет сайта или&nbsp;существующий сайт устарел.</li>
+                    <li>Цель&nbsp;— создать готовое решение, чтобы клиники могли быстрее запускать сайт без&nbsp;индивидуальной разработки с&nbsp;нуля.</li>
+                    <li>Заложить возможность персонализации шаблона под&nbsp;конкретную клинику: менять визуальные элементы, в&nbsp;том числе оформление первого экрана главной страницы, сохраняя общую структуру сайта.</li>
+                    <li>Для&nbsp;владельцев животных важно упростить поиск нужной услуги или&nbsp;специалиста и&nbsp;путь к&nbsp;экстренной помощи.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="solution">
+            <div class="case-group">
+                <div class="case-copy">
+                    <h2 id="solution">Как решал задачу</h2>
+                    <ul>
+                        <li>Разработал визуальную систему сайта: компоненты, их варианты и&nbsp;состояния, типографику, цвета и&nbsp;отступы.</li>
+                        <li>Предусмотрел вариативность первого экрана: фон и&nbsp;изображение питомца можно менять под&nbsp;визуальный стиль клиники, не&nbsp;перестраивая остальной интерфейс. <span class="case-note">Вариант с&nbsp;котом на&nbsp;коричневом фоне&nbsp;— пример персонализации для&nbsp;одного из&nbsp;клиентов.</span></li>
+                    </ul>
+                </div>
+                <div class="case-gallery case-gallery--slider">
+                    <div class="case-slider" data-carousel role="region" aria-roledescription="карусель" aria-label="Варианты первого экрана главной страницы" tabindex="0">
+                        <div class="case-slider__viewport">
+                            <div class="case-slider__track">
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/0.webp" alt="Первый экран с далматинцем на голубом фоне" width="2048" height="1002" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/hero-puppies.webp" alt="Первый экран с двумя щенками на голубом фоне" width="2048" height="1002" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/hero-dog-teal.webp" alt="Первый экран с собакой на бирюзовом фоне" width="2048" height="1002" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/hero-dog-brown.webp" alt="Первый экран с собакой на тёмно-коричневом фоне" width="2048" height="1002" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/hero-cat-teal.webp" alt="Первый экран с котом в полотенце на голубом фоне" width="2048" height="1002" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/hero-cat-client.webp" alt="Персонализированный первый экран для клиента: кот на коричневом фоне" width="2048" height="1002" draggable="false">
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="case-slider__controls" role="group" aria-label="Навигация по вариантам">
+                            <div class="case-slider__dots" data-carousel-dots aria-hidden="true"></div>
+                            <div class="case-slider__arrows">
+                                <button class="case-slider__arrow" data-carousel-prev type="button" aria-label="Предыдущий вариант">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M13.5 8H2.5M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="case-slider__arrow" data-carousel-next type="button" aria-label="Следующий вариант">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <span class="case-slider__status" data-carousel-status role="status" aria-live="polite" aria-atomic="true"></span>
+                    </div>
+                </div>
+                <div class="case-copy">
+                    <ul>
+                        <li>Подготовил адаптивные версии нового дизайна, сохранив доступ к&nbsp;основным действиям на&nbsp;мобильных устройствах.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img class="mobile-shot" src="images/vet/1.webp" alt="Главная страница на мобильном устройстве" width="540" height="1478" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>Проработал интерфейс поиска помощи по&nbsp;симптомам: от&nbsp;выбора питомца до&nbsp;списка симптомов с&nbsp;поиском и&nbsp;фильтрами по&nbsp;срочности.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/vet/2.webp" alt="Выбор животного в разделе симптомов" width="2048" height="1120" loading="lazy">
+                    </figure>
+                </div>
+                <div class="case-copy">
+                    <ul>
+                        <li>В&nbsp;карточках симптомов использовал текстовые обозначения и&nbsp;цветовые акценты, чтобы различать уровни срочности уже на&nbsp;этапе выбора.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/vet/3.webp" alt="Список симптомов собаки с поиском и фильтрами" width="1946" height="2048" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>В&nbsp;списке симптомов обозначил ориентировочную срочность, а&nbsp;на&nbsp;детальной странице предусмотрел её уточнение по&nbsp;сопутствующим признакам. Например, пропуск одного кормления у&nbsp;активной собаки и&nbsp;отказ от&nbsp;еды на&nbsp;фоне повторной рвоты требуют разной оценки.</li>
+                        <li>Возможные причины симптома вынес в&nbsp;отдельный блок, чтобы владелец питомца мог сориентироваться в&nbsp;ситуации, не&nbsp;принимая информацию за&nbsp;диагноз.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/vet/8.webp" alt="Оценка срочности: отказ собаки от еды" width="2048" height="756" loading="lazy">
+                    </figure>
+                    <figure>
+                        <img src="images/vet/7.webp" alt="Возможные причины снижения аппетита у собаки" width="2048" height="765" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-group">
+                <div class="case-copy">
+                    <ul>
+                        <li>В&nbsp;интерфейсе экстренной помощи выделил самые важные действия: звонок, обращение через&nbsp;мессенджеры и&nbsp;переход к&nbsp;карте через&nbsp;кнопку «Куда ехать?».</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <div class="case-slider" data-carousel role="region" aria-roledescription="карусель" aria-label="Экстренная помощь: макет и демонстрация сценария" tabindex="0">
+                        <div class="case-slider__viewport">
+                            <div class="case-slider__track">
+                                <figure class="case-slider__slide" data-carousel-slide>
+                                    <img src="images/vet/emergency-demo-poster.webp?v=3" alt="Экстренная помощь: контакты и кнопка перехода к карте" width="1912" height="850" loading="lazy" draggable="false">
+                                </figure>
+                                <figure class="case-slider__slide case-slider__slide--video" data-carousel-slide>
+                                    <video width="1912" height="850" poster="images/vet/emergency-demo-poster.webp?v=3" preload="none" muted playsinline loop aria-label="Видео работы интерфейса экстренной помощи">
+                                        <source src="images/vet/emergency-demo.mp4?v=3" type="video/mp4">
+                                    </video>
+                                    <button class="case-slider__video-toggle" data-video-toggle type="button" aria-label="Воспроизвести видео">
+                                        <svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+                                            <path data-video-icon d="M7 4.5a1 1 0 0 0-1.6.8v9.4a1 1 0 0 0 1.6.8l7-4.7a1 1 0 0 0 0-1.6Z"/>
+                                        </svg>
+                                    </button>
+                                </figure>
+                            </div>
+                        </div>
+                        <div class="case-slider__controls" role="group" aria-label="Навигация по демонстрации экстренной помощи">
+                            <div class="case-slider__dots" data-carousel-dots aria-hidden="true"></div>
+                            <div class="case-slider__arrows">
+                                <button class="case-slider__arrow" data-carousel-prev type="button" aria-label="Предыдущий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M13.5 8H2.5M7 3.5 2.5 8 7 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="case-slider__arrow" data-carousel-next type="button" aria-label="Следующий слайд">
+                                    <span class="case-slider__arrow-pill">
+                                        <svg viewBox="0 0 16 16" aria-hidden="true" fill="none">
+                                            <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <span class="case-slider__status" data-carousel-status role="status" aria-live="polite" aria-atomic="true"></span>
+                    </div>
+                </div>
+                <div class="case-copy">
+                    <ul>
+                        <li>На&nbsp;одной странице объединил выбор работающего филиала, построение маршрута и&nbsp;симптомный навигатор.</li>
+                    </ul>
+                </div>
+                <div class="case-gallery">
+                    <figure>
+                        <img src="images/vet/5.webp" alt="Карта работающих филиалов с выбором маршрута" width="2048" height="1032" loading="lazy">
+                    </figure>
+                    <figure>
+                        <img src="images/vet/6.webp" alt="Симптомный навигатор на странице экстренной помощи" width="2048" height="1388" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="result">
+            <div class="case-copy">
+                <h2 id="result">Результат</h2>
+                <ul>
+                    <li>Решение реализовано на&nbsp;<a class="case-inline-link" href="https://vet25.ru/" target="_blank" rel="noopener noreferrer">действующем&nbsp;сайте</a> ветеринарной клиники. Ещё три клиники находятся в&nbsp;процессе перехода со&nbsp;старых сайтов.</li>
+                    <li>Клиники могут запускать адаптивные сайты с&nbsp;возможностью настройки оформления и&nbsp;содержания без&nbsp;проектирования интерфейса с&nbsp;нуля.</li>
+                    <li>Сайт помогает владельцам питомцев найти нужную услугу, сориентироваться по&nbsp;симптомам и&nbsp;оперативно связаться с&nbsp;клиникой в&nbsp;экстренной ситуации.</li>
+                    <li>Клиники могут развивать сайт по&nbsp;мере роста бизнеса: добавлять новые услуги, специалистов и&nbsp;филиалы без&nbsp;необходимости перерабатывать существующий интерфейс.</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="case-copy case-site-link-row">
+            <a class="case-site-link" href="https://vet25.ru/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,16,.45A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z"/>
+                </svg>
+                <span>vet25.ru</span>
+            </a>
+        </div>
+
+        <nav class="case-navigation case-navigation--bottom" aria-label="Вернуться ко всем проектам">
+            <a class="back" href="index.html">
+                <svg viewBox="0 0 12 12" aria-hidden="true">
+                    <path d="M8 1 3 6l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Все проекты
+            </a>
+        </nav>
+    </main>
+</body>
+</html>
