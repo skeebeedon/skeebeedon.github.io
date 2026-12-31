@@ -781,6 +781,6 @@ body {letter-spacing:-0.01em;}
 .project-card--soon .card img { opacity: .5; }
 
 .case-site-link svg.case-brand-icon { width: auto; stroke: none; stroke-width: 0; }
-.case-site-link svg.case-brand-icon--figma { height: .72em; }
-.case-site-link svg.case-brand-icon--pixso { height: .82em; }
-.case-site-link-separator { margin-right: 8px; }
+.case-site-link svg.case-brand-icon--figma { height: 16px; }
+.case-site-link svg.case-brand-icon--pixso { height: 16px; }
+.case-site-link-separator { margin-right: 8px; font-size: 20px; line-height: 1.4; color: var(--job-color); }
