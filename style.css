@@ -780,5 +780,7 @@ body {letter-spacing:-0.01em;}
 
 .project-card--soon .card img { opacity: .5; }
 
-.case-site-link svg.case-brand-icon { stroke: none; stroke-width: 0; }
+.case-site-link svg.case-brand-icon { width: auto; stroke: none; stroke-width: 0; }
+.case-site-link svg.case-brand-icon--figma { height: .72em; }
+.case-site-link svg.case-brand-icon--pixso { height: .82em; }
 .case-site-link-separator { margin-right: 8px; }
